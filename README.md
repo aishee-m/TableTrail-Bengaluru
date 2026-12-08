@@ -1,4 +1,4 @@
-# Bengaluru Bites
+# Table Trail Bengaluru
 
 **What should I try if I like Jalsa?** I built Bengaluru Bites to find similar restaurants in Bengaluru using Zomato reviews. The project also explores how restaurants are listed across the city and compares models for predicting their ratings.
 
